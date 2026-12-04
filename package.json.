@@ -1,0 +1,13 @@
+{
+  "name": "miracle-silent-bot",
+  "version": "1.0.0",
+  "description": "Silent Discord voice bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "@discordjs/voice": "^0.19.2"
+  }
+}
